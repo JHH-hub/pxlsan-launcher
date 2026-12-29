@@ -6,8 +6,9 @@
 
 ## 下载安装
 
-- 最新版本下载：[GitHub Releases](https://github.com/JHH-hub/pxlsan-launcher/releases/latest)
-- 推荐下载：`PxlsanLauncher-0.1.0-mvp-portable-win64.zip`（内置独立 Python 运行时，无需手动配置环境）
+- **GitHub Releases（极简启动器版 32.5 MB，适合已有 Forge / ComfyUI 用户）**：[GitHub Releases](https://github.com/JHH-hub/pxlsan-launcher/releases/latest)
+  - 推荐下载：`PxlsanLauncher-0.1.0-mvp-portable-win64.zip`（内置独立 Python 运行时，无需手动配置环境）
+- **百度网盘（含 01 极简启动器版 / 02 完整开箱底座包 6.71 GB / 03 新手入门模型包 6.46 GB）**：https://pan.baidu.com/s/19su_vQj6gxIKQFoNfEKCbg（提取码：`0001`）
 
 ## 核心功能
 
